@@ -1,0 +1,8 @@
+site_name: "testing-1"
+site_description: "Documentation for testing-1"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
